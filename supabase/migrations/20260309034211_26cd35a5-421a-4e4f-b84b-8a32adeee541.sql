@@ -1,0 +1,1 @@
+UPDATE profiles SET instituicao_id = '6020e361-310b-46fa-8722-bc9c57c3f094' WHERE id = '27335340-0261-4902-b5d3-b9647036a21f' AND instituicao_id IS NULL;

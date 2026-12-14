@@ -1,0 +1,1 @@
+ALTER TABLE public.notas ADD CONSTRAINT notas_aluno_atividade_unique UNIQUE (aluno_id, atividade_id);
