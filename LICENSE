@@ -1,0 +1,29 @@
+EduKids — Licença proprietária (source-available)
+
+Copyright (c) 2026 Clodoaldo Silva. Todos os direitos reservados.
+
+Este repositório é publicado para fins de transparência, avaliação e
+contribuição sob os termos abaixo. Ele NÃO é software livre nem open source.
+
+1. Uso permitido
+   Você pode visualizar o código, clonar para estudo pessoal e executar
+   localmente para avaliação não comercial.
+
+2. Uso proibido sem autorização escrita do titular
+   - Uso comercial, hospedagem pública ou oferta como serviço (SaaS),
+     inclusive para escolas ou redes de ensino;
+   - Cópia, modificação ou redistribuição do código ou de partes dele;
+   - Uso da marca, nome, logotipo ou identidade visual "EduKids";
+   - Remoção de avisos de copyright.
+
+3. Contribuições
+   Ao enviar uma contribuição (pull request, patch ou sugestão de código),
+   você concorda com o termo de contribuição descrito em CONTRIBUTING.md,
+   autorizando o titular a usar, modificar, relicenciar e vender o código
+   contribuído, sem obrigação de compensação.
+
+4. Sem garantias
+   O software é fornecido "como está", sem garantias de qualquer tipo.
+
+Para licenciamento comercial ou propostas de aquisição, contate o titular
+pelo site https://clodoaldo.vercel.app
