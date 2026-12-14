@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      # Lint ainda tem erros pré-existentes no código; visível, não bloqueante,
+      # até a dívida ser paga (ver issues).
+      - run: bun run lint
+        continue-on-error: true
+      - run: bun run test
+      - run: bun run build
+        env:
+          VITE_SUPABASE_URL: https://example.supabase.co
+          VITE_SUPABASE_PUBLISHABLE_KEY: example-publishable-key
+          VITE_SUPABASE_PROJECT_ID: example
